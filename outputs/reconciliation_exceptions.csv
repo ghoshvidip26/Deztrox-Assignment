@@ -1,0 +1,17 @@
+exception_type,severity,reference,customer,invoice_no,amount,detail,action_required
+duplicate_invoice_row,high,INV-1027,Nandi Foods Distribution,INV-1027,63000.00,Voucher appears twice in the sales register; counted once,Confirm in Tally and remove the repeated entry
+partial_match,medium,NSB-003,Godavari Agencies,INV-1018,82320.00,Short by 1680.00 with no approved reason; still outstanding,Finance review
+reversed,high,NSB-005,Vidarbha Trading Co,,39900.00,Cheque 004512 returned unpaid (NSB-D008); not allocated,Finance review
+review_required,medium,NSB-008,Konkan Distributors,"INV-1007, INV-1008, INV-1033",140000.00,Receipt covers several invoices; allocation needs confirmation (one combination sums exactly),Finance review
+matched,medium,NSB-010,Kaveri Mart LLP,INV-1017,99750.00,Paid by group company Kaveri Holdings LLP (noted in customer master),Finance review
+partial_match,medium,CSB-003,Ganesh Wholesale,NGP-0089,55020.00,Short by 2000.00 with no approved reason; still outstanding; NGP-0089 prints 57020.00 but its taxable value and tax add to 55020.00; confirm the correct total,Finance review
+review_required,medium,NSB-012,Om Sai Supermarkets,INV-1023,14750.00,Candidate from fuzzy name and amount; confirm payer,Finance review
+duplicate_suspected,high,NSB-013,Patil & Sons,INV-1012,73500.00,INV-1012 is already settled by NSB-004; not allocated again,Finance review
+review_required,medium,NSB-016,Sai Krupa Enterprises,INV-1043,36750.00,"Quotes INV-1043, which belongs to Nandi Foods Distribution, but the narration does not identify that customer",Finance review
+matched,medium,NSB-019,Vidarbha Trading Co,INV-0988,39900.00,Replacement for a dishonoured cheque; confirm against the return,Finance review
+partial_match,medium,NSB-020,Om Sai Supermarkets,INV-1023,11500.00,Short by 14750.00 with no approved reason; still outstanding,Finance review
+duplicate_customer_master,high,"C01, C13",Shree Balaji Traders / Sri Balaji Traders Pvt Ltd,,,Share GSTIN 27AAJFS2231K1Z3; credit days 30 vs 45. Each invoice uses the record whose name matches it,Merge records and confirm the agreed credit term
+branch_invoice_check,high,NGP-0087,Vidarbha Trading Co,,46200.00,Not yet entered in head office books (NGP-0087.pdf),Verify with the branch and book in head office
+branch_invoice_check,high,NGP-0089,Ganesh Wholesale,,57020.00,Not yet entered in head office books; Printed total 57020.00 differs from taxable + tax 55020.00 by 2000.00 (NGP-0089.pdf),Verify with the branch and book in head office
+branch_invoice_check,high,NGP-0090,Wardha Kirana Stores,,21000.00,"Not yet entered in head office books; Customer not in master: no credit term, due date unknown; Buyer GSTIN has 14 characters, not 15 (NGP-0090.pdf)",Verify with the branch and book in head office
+branch_invoice_check,high,NGP-0091,Patil & Sons,,31360.00,Not yet entered in head office books; Scan transcribed by AI; human verification pending (NGP-0091_scan.pdf),Verify with the branch and book in head office

@@ -1,0 +1,37 @@
+invoice_no,source,customer_code,customer_name,customer_gstin,invoice_date,credit_days,due_date,invoice_amount,credit_note_adjustment,receipt_allocation,deduction_adjustment,outstanding,days_overdue,ageing_bucket,credit_notes,receipts,included_in_totals,notes
+INV-0988,Head office sales register,C09,Vidarbha Trading Co,27AACFV4456B1ZB,2026-07-20,30,2026-08-19,39900.00,0,39900.00,0,0.00,103,Settled,,NSB-019,True,
+INV-0995,Head office sales register,C03,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,2026-08-12,60,2026-10-11,525000.00,105000,420000.00,0,0.00,50,Settled,CN-0042,NSB-017,True,
+INV-1002,Head office sales register,C03,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,2026-08-28,60,2026-10-27,315000.00,0,0,0,315000.00,34,31-60,,,True,
+INV-1004,Head office sales register,C01,Shree Balaji Traders,27AAJFS2231K1Z3,2026-09-03,30,2026-10-03,89250.00,0,89250.00,0,0.00,58,Settled,,NSB-001,True,"Customer master has conflicting credit days [30, 45]; used 30"
+INV-1007,Head office sales register,C02,Konkan Distributors,27AAHFK7781L1ZM,2026-09-10,30,2026-10-10,67200.00,0,0,0,67200.00,51,31-60,,,True,Unconfirmed receipt(s) may apply: NSB-008
+INV-1008,Head office sales register,C02,Konkan Distributors,27AAHFK7781L1ZM,2026-09-18,30,2026-10-18,50400.00,0,0,0,50400.00,43,31-60,,,True,Unconfirmed receipt(s) may apply: NSB-008
+INV-1009,Head office sales register,C05,Nandi Foods Distribution,29AAFCN9034R1ZL,2026-09-20,45,2026-11-04,126000.00,0,126000.00,0,0.00,26,Settled,,NSB-002,True,
+INV-1011,Head office sales register,C09,Vidarbha Trading Co,27AACFV4456B1ZB,2026-09-25,30,2026-10-25,23100.00,0,0,0,23100.00,36,31-60,,,True,
+INV-1012,Head office sales register,C06,Patil & Sons,27AAEFP6619M1ZR,2026-10-01,30,2026-10-31,73500.00,0,73500.00,0,0.00,30,Settled,,NSB-004,True,
+INV-1014,Head office sales register,C07,Deccan Retail Chain Ltd,29AADCD3378H1ZF,2026-10-03,60,2026-12-02,262500.00,0,262250.00,250.00,0.00,0,Settled,,NSB-009,True,
+INV-1015,Head office sales register,C08,Sai Krupa Enterprises,27AAMFS8812C1Z2,2026-10-06,30,2026-11-05,60480.00,0,60480.00,0,0.00,25,Settled,,NSB-007,True,
+INV-1017,Head office sales register,C11,Kaveri Mart LLP,29ABDFK2201A1Z2,2026-10-09,45,2026-11-23,99750.00,0,99750.00,0,0.00,7,Settled,,NSB-010,True,
+INV-1018,Head office sales register,C04,Godavari Agencies,27AAGFG1102P1ZG,2026-10-12,30,2026-11-11,84000.00,0,82320.00,0,1680.00,19,1-30,,NSB-003,True,
+INV-1020,Head office sales register,C10,Ganesh Wholesale,27AALFG3390E1ZC,2026-10-15,30,2026-11-14,112000.00,11200,100800.00,0,0.00,16,Settled,CN-0041,NSB-011,True,
+INV-1021,Head office sales register,C12,Rajhans Distributors,30AAKFR7740G1Z9,2026-10-18,30,2026-11-17,42000.00,0,42000.00,0,0.00,13,Settled,,CSB-002,True,
+INV-1023,Head office sales register,C14,Om Sai Supermarkets,27AANFO5528J1ZR,2026-10-20,30,2026-11-19,26250.00,0,11500.00,0,14750.00,11,1-30,,NSB-020,True,Unconfirmed receipt(s) may apply: NSB-012
+INV-1027,Head office sales register,C05,Nandi Foods Distribution,29AAFCN9034R1ZL,2026-10-22,45,2026-12-06,63000.00,0,0,0,63000.00,0,Not Due,,,True,
+INV-1027,Head office sales register,C05,Nandi Foods Distribution,29AAFCN9034R1ZL,2026-10-22,45,2026-12-06,63000.00,0,0,0,0,0,Excluded,,,False,Repeated register row: excluded from all totals
+INV-1029,Head office sales register,C01,Shree Balaji Traders,27AAJFS2231K1Z3,2026-10-26,30,2026-11-25,52500.00,0,0,0,52500.00,5,1-30,,,True,"Customer master has conflicting credit days [30, 45]; used 30"
+INV-1030,Head office sales register,C06,Patil & Sons,27AAEFP6619M1ZR,2026-10-28,30,2026-11-27,31500.00,3150,0,0,28350.00,3,1-30,CN-0043,,True,
+INV-1031,Head office sales register,C03,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,2026-11-02,60,2027-01-01,472500.00,0,0,0,472500.00,0,Not Due,,,True,
+INV-1032,Head office sales register,C07,Deccan Retail Chain Ltd,29AADCD3378H1ZF,2026-11-04,60,2027-01-03,189000.00,0,188820.00,180.00,0.00,0,Settled,,CSB-006,True,
+INV-1033,Head office sales register,C02,Konkan Distributors,27AAHFK7781L1ZM,2026-11-05,30,2026-12-05,22400.00,0,0,0,22400.00,0,Not Due,,,True,Unconfirmed receipt(s) may apply: NSB-008
+INV-1034,Head office sales register,C08,Sai Krupa Enterprises,27AAMFS8812C1Z2,2026-11-06,30,2026-12-06,36750.00,0,0,0,36750.00,0,Not Due,,,True,Unconfirmed receipt(s) may apply: NSB-016
+INV-1035,Head office sales register,C10,Ganesh Wholesale,27AALFG3390E1ZC,2026-11-09,30,2026-12-09,53760.00,0,0,0,53760.00,0,Not Due,,,True,
+INV-1036,Head office sales register,C12,Rajhans Distributors,30AAKFR7740G1Z9,2026-11-12,30,2026-12-12,27300.00,0,27300.00,0,0.00,0,Settled,,NSB-015,True,
+INV-1038,Head office sales register,C04,Godavari Agencies,27AAGFG1102P1ZG,2026-11-14,30,2026-12-14,44100.00,0,43218.00,882.00,0.00,0,Settled,,NSB-014,True,
+INV-1040,Head office sales register,C09,Vidarbha Trading Co,27AACFV4456B1ZB,2026-11-18,30,2026-12-18,18900.00,0,0,0,18900.00,0,Not Due,,,True,
+INV-1041,Head office sales register,C11,Kaveri Mart LLP,29ABDFK2201A1Z2,2026-11-20,45,2027-01-04,67200.00,0,0,0,67200.00,0,Not Due,,,True,
+INV-1043,Head office sales register,C05,Nandi Foods Distribution,29AAFCN9034R1ZL,2026-11-23,45,2027-01-07,84000.00,0,0,0,84000.00,0,Not Due,,,True,
+INV-1045,Head office sales register,C14,Om Sai Supermarkets,27AANFO5528J1ZR,2026-11-25,30,2026-12-25,15750.00,0,0,0,15750.00,0,Not Due,,,True,
+INV-1046,Head office sales register,C01,Shree Balaji Traders,27AAJFS2231K1Z3,2026-11-26,30,2026-12-26,34650.00,0,0,0,34650.00,0,Not Due,,,True,"Customer master has conflicting credit days [30, 45]; used 30"
+NGP-0087,Nagpur branch (not in head office books),C09,Vidarbha Trading Co,27AACFV4456B1ZB,2026-10-30,30,2026-11-29,46200.00,0,46200.00,0,0.00,1,Settled,,CSB-001,True,Not yet entered in head office books
+NGP-0089,Nagpur branch (not in head office books),C10,Ganesh Wholesale,27AALFG3390E1ZC,2026-11-03,30,2026-12-03,57020.00,0,55020.00,0,2000.00,0,Not Due,,CSB-003,True,Not yet entered in head office books; Printed total 57020.00 differs from taxable + tax 55020.00 by 2000.00
+NGP-0090,Nagpur branch (not in head office books),,Wardha Kirana Stores,27AABFW1234K1Z,2026-11-10,,,21000.00,0,0,0,21000.00,,Unknown,,,True,"Not yet entered in head office books; Customer not in master: no credit term, due date unknown; Buyer GSTIN has 14 characters, not 15; Credit term ambiguous: due date unknown"
+NGP-0091,Nagpur branch (not in head office books),C06,Patil & Sons,27AAEFP6619M1ZR,2026-11-16,30,2026-12-16,31360.00,0,31360.00,0,0.00,0,Settled,,CSB-004,True,Not yet entered in head office books; Scan transcribed by AI; human verification pending

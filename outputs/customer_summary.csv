@@ -1,0 +1,15 @@
+customer_codes,customer_name,gstin,credit_days,total_outstanding,overdue_outstanding,oldest_overdue_days,overdue_invoice_count,unconfirmed_receipts,receipts_for_missing_invoices,bucket_Not Due,bucket_1-30,bucket_31-60,bucket_61-90,bucket_90+,bucket_Unknown,risk_classification,evidence
+C03,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,60,787500.00,315000.00,34,1,0,0,472500.00,0,315000.00,0,0,0,credit_hold_review,"Overdue 315000.00, oldest 34 days"
+C09,Vidarbha Trading Co,27AACFV4456B1ZB,30,42000.00,23100.00,36,1,0,0,18900.00,0,23100.00,0,0,0,credit_hold_review,"Overdue 23100.00, oldest 36 days; Cheque dishonoured in November; 2 receipt(s) awaiting review"
+C02,Konkan Distributors,27AAHFK7781L1ZM,30,140000.00,117600.00,51,2,140000.00,0,22400.00,0,117600.00,0,0,0,monitor,"Overdue 117600.00, oldest 51 days; 1 receipt(s) awaiting review; Unconfirmed receipts of 140000.00 could clear the overdue; resolve them before considering a hold"
+"C01, C13",Shree Balaji Traders / Sri Balaji Traders Pvt Ltd,27AAJFS2231K1Z3,30 / 45,87150.00,52500.00,5,1,0,0,34650.00,52500.00,0,0,0,0,monitor,"Overdue 52500.00, oldest 5 days; Duplicate master records C01, C13 share a GSTIN with credit terms [30, 45]"
+C06,Patil & Sons,27AAEFP6619M1ZR,30,28350.00,28350.00,3,1,73500.00,0,0,28350.00,0,0,0,0,monitor,"Overdue 28350.00, oldest 3 days; 1 receipt(s) awaiting review"
+C14,Om Sai Supermarkets,27AANFO5528J1ZR,30,30500.00,14750.00,11,1,14750.00,0,15750.00,14750.00,0,0,0,0,monitor,"Overdue 14750.00, oldest 11 days; 2 receipt(s) awaiting review"
+C04,Godavari Agencies,27AAGFG1102P1ZG,30,1680.00,1680.00,19,1,0,0,0,1680.00,0,0,0,0,monitor,"Overdue 1680.00, oldest 19 days; 1 receipt(s) awaiting review"
+C11,Kaveri Mart LLP,29ABDFK2201A1Z2,45,67200.00,0,0,0,0,0,67200.00,0,0,0,0,0,monitor,1 receipt(s) awaiting review
+C10,Ganesh Wholesale,27AALFG3390E1ZC,30,55760.00,0,0,0,0,0,55760.00,0,0,0,0,0,monitor,1 receipt(s) awaiting review
+C08,Sai Krupa Enterprises,27AAMFS8812C1Z2,30,36750.00,0,0,0,36750.00,0,36750.00,0,0,0,0,0,monitor,1 receipt(s) awaiting review
+NEW,Wardha Kirana Stores,27AABFW1234K1Z,,21000.00,0,0,0,0,0,0,0,0,0,0,21000.00,monitor,Not in the customer master; Some due dates unknown
+C05,Nandi Foods Distribution,29AAFCN9034R1ZL,45,147000.00,0,0,0,0,0,147000.00,0,0,0,0,0,normal,No overdue balance or open exceptions
+C07,Deccan Retail Chain Ltd,29AADCD3378H1ZF,60,0,0,0,0,0,0,0,0,0,0,0,0,normal,No overdue balance or open exceptions
+C12,Rajhans Distributors,30AAKFR7740G1Z9,30,0,0,0,0,0,0,0,0,0,0,0,0,normal,No overdue balance or open exceptions

@@ -1,0 +1,5 @@
+item,type,original_value,effective_value,source,reason
+CN-0042,credit_note_approval,(blank),Approved by Meera Iyer (CFO),Meera's follow-up email,Explicit approval of CN-0042
+V01 Nashik Spice Mills,msme_status,Unknown / master value,MSME=True,CFO-provided correction,MSME status supplied by Meera
+V02 Sharma Packaging,msme_status,Unknown / master value,MSME=True,CFO-provided correction,MSME status supplied by Meera
+V06 Rathi Chillies Traders,msme_status,Unknown / master value,MSME=True,CFO-provided correction,MSME status supplied by Meera
